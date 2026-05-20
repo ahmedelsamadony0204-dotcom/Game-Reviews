@@ -1,0 +1,111 @@
+body{
+   background-color:  #272b30;
+}
+nav{
+  background-color: #234C6A !important;
+}
+.navbar{
+   width: 75%;
+   margin-top: -30px;
+}
+header img {
+   max-height: 30vh;
+   
+}
+h5 a{
+   color: #fff !important;
+}
+#navbarNav li a{
+color: #fff !important;
+}
+
+
+/* اللون للينك النشط (active) */
+#navbarNav li a.active {
+    color: #09c !important; /* اللون اللي عايزه للـ active */
+}
+#navbarNav li a:hover {
+    color: #09c !important;
+}
+ /*home*/
+.games .card{
+   filter: grayscale(0.7);
+   transition: all 0.5s;
+    display: flex;
+  flex-direction: column;
+}
+.games .card:hover{
+   filter: grayscale(0);
+  transform: scale(1.05);
+}
+.card{
+   display: flex;
+   flex-direction: column;
+}
+.card-footer {
+  margin-top: auto;
+}
+.badge{
+   color: #fff;
+}
+
+.card-text{
+   color: #607B8F;
+}
+.badge2{
+   color: #fff !important;
+}
+
+.loading {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background-color: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  
+}
+
+.loader {
+    width: 48px;
+    height: 48px;
+    border: 5px solid #FFF;
+    border-bottom-color: transparent;
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+
+    @keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+    } 
+
+.details {
+   background-color: #272729be;
+
+   backdrop-filter: blur(4px);
+   min-height: 100vh;
+}
+.p{
+   color: #fff;
+}
+.header img {
+   max-height: 30vh;
+   object-fit: cover;
+}
